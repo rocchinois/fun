@@ -1,1 +1,1 @@
-print("Grandpa says he doesn't need GPS—he's been lost so long, the roads ask him for directions.")
+print("I didn't knock it over—I was testing gravity, and gravity passed with flying colors.")
